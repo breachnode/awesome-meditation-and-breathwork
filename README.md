@@ -92,6 +92,7 @@ One small thing a day. Nothing here takes more than ten minutes.
 ## 🆓 Free Tools
 
 An app is a timer, a library, and a reminder. Handy — never required. Every technique in this guide is free, and the free tools come first.
+- **[SimpleBreath Timer](https://www.simplebreath.vip/timer)** — A plain, no-account web timer for the rhythms in this guide: 4-6 (no hold), Box 4-4-4-4, and 4-7-8, with bilingual English/Chinese labels and shareable presets such as `?mode=box&minutes=2`. No download, no sign-up, no premium tier on the core timer — everyday practice support, not medical care. `Free`
 
 - **[Mindfulness Coach — VA National Center for PTSD](https://www.ptsd.va.gov/appvid/mobile/mindfulcoach_app.asp)** — If you download one app from this guide, start here. A complete, genuinely free meditation app from the Department of Veterans Affairs, built for veterans and open to everyone: guided training, audio exercises, progress tracking — and it takes and shares no personal information, and has nothing to sell you, because it's the VA, not a startup. `Free`
 - **[Healthy Minds Program — Healthy Minds Innovations](https://play.google.com/store/apps/details?id=com.healthyminds&hl=en_US&gl=US)** — The science-first app, built by the nonprofit arm of the University of Wisconsin–Madison's Center for Healthy Minds. It teaches four trainable skills — Awareness, Connection, Insight, Purpose — through guided practices and short lessons. Free means free here: donor-funded, no subscription, no ads. `Free`
